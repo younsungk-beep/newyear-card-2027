@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 신년인사</title>
+<meta name="description" content="봉투를 열어 마음을 확인해 보세요">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2027 신년인사가 도착했습니다">
+<meta property="og:description" content="봉투를 열어 마음을 확인해 보세요">
+<meta name="theme-color" content="#0F1B2D">
+<meta name="robots" content="noindex,nofollow">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1B2D'/%3E%3Crect x='4' y='4' width='56' height='56' rx='10' fill='none' stroke='%23D6B46C' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='700' fill='%23F3E0A8'%3E27%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy-deep:#09111E;--navy-base:#0F1B2D;--navy-mid:#162842;--navy-light:#203759;--hanji-bg:#FAF6EE;--hanji-warm:#F2EADB;--gold-solid:#D6B46C;--gold-soft:#E8CFA0;--gold-deep:#9A7835;--gold-foil:linear-gradient(135deg,#C8A45D 0%,#F3E0A8 48%,#B89146 100%);--ink-primary:#172336;--ink-body:#2A3547;--ink-muted:#667080;--font-serif-title:"Noto Serif KR","Gowun Batang","Nanum Myeongjo","Batang",Georgia,serif;--font-serif-body:"Gowun Batang","Noto Serif KR","Nanum Myeongjo","Batang",Georgia,serif;--font-ui:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;--ease-out-expo:cubic-bezier(0.22,1,0.36,1);--ease-book:cubic-bezier(0.25,0.85,0.3,1);--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px);--safe-left:env(safe-area-inset-left,0px);--safe-right:env(safe-area-inset-right,0px)}
+*,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;width:100%;overflow-x:hidden;background-color:var(--navy-base);color:var(--hanji-bg);font-family:var(--font-serif-body);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{min-height:100vh;min-height:100dvh}
+button,input,textarea,select{font-family:inherit}
+:focus-visible{outline:2px solid var(--gold-soft);outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hidden{display:none !important}
+.recipient-shell{position:relative;width:100%;min-height:100vh;min-height:100dvh;padding:calc(20px + var(--safe-top)) calc(16px + var(--safe-right)) calc(28px + var(--safe-bottom)) calc(16px + var(--safe-left));display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(ellipse 85% 60% at 50% 24%,rgba(36,61,98,0.62) 0%,rgba(15,27,45,0) 68%),radial-gradient(circle at 50% 82%,rgba(214,180,108,0.08) 0%,rgba(15,27,45,0) 56%),linear-gradient(180deg,#122138 0%,#0F1B2D 52%,#09111E 100%)}
+.recipient-shell::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0.35;background-image:radial-gradient(1px 1px at 18% 22%,rgba(243,224,168,0.65),transparent),radial-gradient(1.2px 1.2px at 82% 18%,rgba(243,224,168,0.5),transparent),radial-gradient(1px 1px at 74% 76%,rgba(243,224,168,0.45),transparent),radial-gradient(1px 1px at 26% 78%,rgba(243,224,168,0.4),transparent),radial-gradient(1.5px 1.5px at 50% 10%,rgba(243,224,168,0.55),transparent)}
+.stage-wrap{position:relative;width:100%;max-width:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2}
+.envelope-stage{position:relative;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:440px;transition:opacity 0.4s ease,transform 0.6s var(--ease-out-expo)}
+.envelope-stage.is-leaving{opacity:0;pointer-events:none}
+.envelope-trigger{position:relative;width:min(88vw,356px);height:min(61vw,246px);min-height:214px;cursor:pointer;perspective:1200px;-webkit-perspective:1200px;transform:translate3d(0,0,0);transition:transform 0.65s var(--ease-out-expo),opacity 0.55s ease;user-select:none;border-radius:8px}
+.envelope-trigger:hover .env-body-shadow{opacity:0.95}
+.envelope-trigger.is-exiting{transform:translate3d(0,120px,0) scale(0.92);opacity:0}
+.env-body-shadow{position:absolute;inset:10px 6px -14px;border-radius:14px;background:radial-gradient(ellipse at center,rgba(2,6,14,0.72) 0%,rgba(2,6,14,0) 74%);pointer-events:none;opacity:0.8;transition:opacity 0.35s ease}
+.env-back{position:absolute;inset:0;border-radius:6px;background:linear-gradient(160deg,#162844 0%,#0D192B 100%);border:1px solid rgba(214,180,108,0.42);box-shadow:inset 0 0 0 4px rgba(15,27,45,0.85),inset 0 0 0 5px rgba(214,180,108,0.22);overflow:hidden}
+.env-inner-lining{position:absolute;inset:5px;border-radius:3px;background:radial-gradient(circle at 50% 0%,rgba(255,247,224,0.45) 0%,rgba(214,180,108,0) 60%),linear-gradient(135deg,#B99347 0%,#ECD79E 48%,#AE863B 100%);opacity:0.95}
+.env-slit-glow{position:absolute;left:6%;right:6%;top:-18px;height:54px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(243,224,168,0.88) 0%,rgba(214,180,108,0.32) 48%,rgba(214,180,108,0) 76%);opacity:0;transform:scaleX(0.6) scaleY(0.4);pointer-events:none;z-index:4;transition:opacity 0.38s ease,transform 0.48s var(--ease-out-expo)}
+.envelope-trigger.is-opening .env-slit-glow{opacity:1;transform:scaleX(1.1) scaleY(1.15)}
+.env-card-peek{position:absolute;left:6%;right:6%;top:12px;bottom:10px;border-radius:5px;background:linear-gradient(160deg,#172B49 0%,#0E1C31 100%);border:1px solid rgba(214,180,108,0.65);box-shadow:0 -6px 22px rgba(243,224,168,0.18),0 8px 20px rgba(0,0,0,0.4);z-index:3;opacity:0;transform:translate3d(0,26%,0) scale(0.95);transition:transform 0.6s var(--ease-out-expo),opacity 0.35s ease;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:22px;overflow:hidden;pointer-events:none}
+.env-card-peek::after{content:"";position:absolute;inset:7px;border:1px solid rgba(214,180,108,0.36);border-radius:2px}
+.env-card-peek-year{font-family:var(--font-serif-title);font-size:24px;font-weight:700;letter-spacing:0.14em;background:var(--gold-foil);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--gold-solid)}
+.envelope-trigger.is-card-rising .env-card-peek{opacity:1;transform:translate3d(0,-68%,0) scale(1)}
+.env-front-pocket{position:absolute;inset:0;z-index:5;pointer-events:none;border-radius:6px;overflow:hidden}
+.env-front-pocket svg{display:block;width:100%;height:100%}
+.env-flap-wrap{position:absolute;top:0;left:0;width:100%;height:62%;z-index:7;transform-origin:top center;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;transform:rotateX(0deg);transition:transform 0.55s var(--ease-out-expo);pointer-events:none}
+.envelope-trigger.is-flap-open .env-flap-wrap{transform:rotateX(-175deg)}
+.envelope-trigger.is-flap-behind .env-flap-wrap{z-index:2}
+.env-flap-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.env-flap-face svg{display:block;width:100%;height:100%}
+.env-flap-inside{transform:rotateX(180deg)}
+.wax-seal-wrap{position:absolute;left:50%;top:56%;width:78px;height:78px;margin-left:-39px;margin-top:-39px;z-index:9;display:flex;align-items:center;justify-content:center;transition:transform 0.25s ease-out,opacity 0.25s ease-out}
+.wax-seal-glow{position:absolute;inset:-12px;border-radius:50%;background:radial-gradient(circle,rgba(243,224,168,0.45) 0%,rgba(214,180,108,0.14) 50%,rgba(214,180,108,0) 72%);animation:sealGlowPulse 2.8s ease-in-out infinite;pointer-events:none}
+.wax-seal{position:relative;width:72px;height:72px;border-radius:50%;animation:sealBreath 2.8s ease-in-out infinite;filter:drop-shadow(0 6px 12px rgba(4,10,20,0.65))}
+.wax-seal svg{display:block;width:100%;height:100%}
+.wax-seal-wrap.is-pressed{transform:scale(0.92)}
+.wax-seal-wrap.is-pressed .wax-seal,.wax-seal-wrap.is-lifted .wax-seal,.wax-seal-wrap.is-pressed .wax-seal-glow,.wax-seal-wrap.is-lifted .wax-seal-glow{animation:none}
+.wax-seal-wrap.is-lifted{transform:translate3d(0,-34px,0) scale(1.06);opacity:0}
+@keyframes sealBreath{0%,100%{transform:scale(1)}
+50%{transform:scale(1.045)}
+}
+@keyframes sealGlowPulse{0%,100%{opacity:0.45;transform:scale(0.96)}
+50%{opacity:0.92;transform:scale(1.08)}
+}
+.particles-layer{position:absolute;left:50%;top:26%;width:1px;height:1px;z-index:12;pointer-events:none}
+.gold-particle{position:absolute;top:0;left:0;border-radius:1px;background:var(--gold-foil);opacity:0;will-change:transform,opacity}
+.gold-particle.is-burst{animation:particleRise var(--p-dur,0.55s) var(--ease-out-expo) var(--p-delay,0s) forwards}
+@keyframes particleRise{0%{opacity:0;transform:translate3d(var(--p-x0,0px),10px,0) rotate(0deg) scale(0.4)}
+20%{opacity:0.95}
+100%{opacity:0;transform:translate3d(var(--p-x1,0px),var(--p-y1,-130px),0) rotate(var(--p-rot,90deg)) scale(1.05)}
+}
+.stage-prompt{margin-top:28px;font-family:var(--font-serif-body);font-size:13.5px;letter-spacing:0.12em;color:rgba(232,207,160,0.88);text-align:center;min-height:24px;transition:opacity 0.35s ease,transform 0.35s ease}
+.stage-prompt.is-hidden{opacity:0;transform:translate3d(0,6px,0)}
+.card-stage{position:relative;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;pointer-events:none;transform:translate3d(0,40%,0) scale(0.95);transition:transform 0.6s var(--ease-out-expo),opacity 0.45s ease}
+.card-stage.is-visible{opacity:1;pointer-events:auto;transform:translate3d(0,-2%,0) scale(1)}
+.card-book-viewport{position:relative;width:min(88vw,368px);height:clamp(496px,73dvh,578px);perspective:1400px;-webkit-perspective:1400px}
+.card-interior{position:absolute;inset:1px;border-radius:7px;background-color:var(--hanji-bg);background-image:radial-gradient(circle at 18% 15%,rgba(255,255,255,0.72) 0%,rgba(250,246,238,0) 48%),radial-gradient(circle at 84% 85%,rgba(214,180,108,0.13) 0%,rgba(250,246,238,0) 52%),radial-gradient(circle at 50% 50%,rgba(238,228,208,0.32) 0%,rgba(250,246,238,0) 70%);box-shadow:0 24px 56px rgba(3,8,18,0.58),0 2px 10px rgba(3,8,18,0.32),inset 14px 0 22px -12px rgba(96,74,34,0.16);overflow:hidden;display:flex;flex-direction:column;padding:22px 22px 20px;color:var(--ink-body)}
+.hanji-texture-layer{position:absolute;inset:0;pointer-events:none;opacity:0.24;mix-blend-mode:multiply}
+.hanji-texture-layer svg{width:100%;height:100%;display:block}
+.card-interior::before{content:"";position:absolute;inset:10px;border:1px solid rgba(184,145,70,0.42);border-radius:4px;pointer-events:none}
+.card-interior::after{content:"";position:absolute;inset:14px;border:0.5px solid rgba(184,145,70,0.28);border-radius:2px;pointer-events:none}
+.interior-inner{position:relative;z-index:2;display:flex;flex-direction:column;height:100%;padding:8px 6px 4px}
+.interior-reveal{opacity:0;transform:translate3d(0,10px,0);transition:opacity 0.55s ease,transform 0.55s var(--ease-out-expo)}
+.card-stage.is-opened .interior-reveal{opacity:1;transform:translate3d(0,0,0)}
+.card-stage.is-opened .reveal-1{transition-delay:0.28s}
+.card-stage.is-opened .reveal-2{transition-delay:0.40s}
+.card-stage.is-opened .reveal-3{transition-delay:0.52s}
+.card-stage.is-opened .reveal-4{transition-delay:0.64s}
+.interior-header{display:flex;flex-direction:column;align-items:center;text-align:center;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid rgba(184,145,70,0.28);flex-shrink:0}
+.interior-crest{width:32px;height:16px;margin-bottom:6px}
+.interior-kicker{font-family:var(--font-serif-title);font-size:13px;font-weight:500;letter-spacing:0.22em;color:var(--gold-deep)}
+.interior-recipient{font-family:var(--font-serif-title);font-size:21px;font-weight:700;line-height:1.45;color:var(--ink-primary);margin:0 0 14px;word-break:keep-all;flex-shrink:0}
+.interior-message-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-right:4px;margin-bottom:14px}
+.interior-message-scroll::-webkit-scrollbar{width:4px}
+.interior-message-scroll::-webkit-scrollbar-thumb{background:rgba(184,145,70,0.35);border-radius:4px}
+.interior-message{margin:0;font-family:var(--font-serif-body);font-size:16px;line-height:1.85;color:var(--ink-body);white-space:pre-wrap;word-break:keep-all;overflow-wrap:break-word}
+.interior-signature-wrap{flex-shrink:0;padding-top:12px;border-top:1px solid rgba(184,145,70,0.2);display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.interior-signature{font-family:var(--font-serif-body);font-size:16px;font-weight:700;letter-spacing:0.08em;color:var(--ink-primary)}
+.signature-seal{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border:1px solid rgba(176,68,52,0.55);border-radius:3px;font-family:var(--font-serif-title);font-size:10px;color:rgba(176,68,52,0.78);line-height:1;user-select:none}
+.card-cover-leaf{position:absolute;inset:0;z-index:6;cursor:pointer;transform-origin:left center;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;transform:rotateY(0deg);transition:transform 0.72s var(--ease-book),opacity 0.32s ease 0.42s;border-radius:8px;user-select:none}
+.card-stage.is-opened .card-cover-leaf{transform:rotateY(-165deg);opacity:0;pointer-events:none}
+.card-cover-front,.card-cover-back{position:absolute;inset:0;border-radius:8px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.card-cover-front{background:radial-gradient(ellipse 80% 50% at 50% 24%,rgba(36,62,102,0.72) 0%,rgba(15,27,45,0) 68%),linear-gradient(168deg,#162944 0%,#0F1B2D 54%,#0B1524 100%);border:1px solid rgba(214,180,108,0.52);box-shadow:0 24px 56px rgba(2,7,16,0.65),0 2px 12px rgba(214,180,108,0.12),inset 0 1px 0 rgba(243,224,168,0.22);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:26px 22px 30px}
+.cover-grain{position:absolute;inset:0;pointer-events:none;opacity:0.11}
+.cover-grain svg{width:100%;height:100%;display:block}
+.cover-frame-outer{position:absolute;inset:11px;border:1px solid rgba(214,180,108,0.56);border-radius:4px;pointer-events:none}
+.cover-frame-inner{position:absolute;inset:16px;border:0.5px solid rgba(214,180,108,0.34);border-radius:2px;pointer-events:none}
+.cover-shimmer{position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:8px}
+.cover-shimmer::after{content:"";position:absolute;top:-30%;left:-60%;width:55%;height:160%;background:linear-gradient(105deg,rgba(243,224,168,0) 0%,rgba(243,224,168,0.09) 48%,rgba(243,224,168,0) 100%);transform:translate3d(0,0,0);animation:foilShimmer 5.6s ease-in-out infinite}
+@keyframes foilShimmer{0%,100%{transform:translate3d(0,0,0);opacity:0}
+12%{opacity:1}
+48%{transform:translate3d(380%,0,0);opacity:0}
+}
+.cover-art-wrap{position:relative;z-index:2;width:100%;flex:1 1 auto;display:flex;align-items:center;justify-content:center;margin-top:4px}
+.cover-art-svg{width:100%;max-width:296px;height:auto;max-height:248px;display:block}
+.cover-typo{position:relative;z-index:2;text-align:center;width:100%;padding-top:8px}
+.cover-year{position:relative;display:inline-block;margin:0;font-family:var(--font-serif-title);font-size:38px;font-weight:700;line-height:1.1;letter-spacing:0.16em;text-indent:0.16em;background:var(--gold-foil);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--gold-solid);filter:drop-shadow(0 2px 10px rgba(214,180,108,0.24))}
+.cover-en{margin:8px 0 0;font-family:var(--font-serif-title);font-size:12.5px;font-weight:500;letter-spacing:0.3em;text-indent:0.3em;color:var(--gold-solid);opacity:0.92}
+.cover-divider{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px auto;width:128px}
+.cover-divider-line{flex:1;height:1px;background:linear-gradient(90deg,rgba(214,180,108,0) 0%,rgba(214,180,108,0.7) 50%,rgba(214,180,108,0) 100%)}
+.cover-divider-dot{width:5px;height:5px;transform:rotate(45deg);background:var(--gold-foil)}
+.cover-kr{margin:0;font-family:var(--font-serif-title);font-size:17px;font-weight:500;letter-spacing:0.14em;text-indent:0.14em;color:#F2E6CC}
+.card-cover-back{transform:rotateY(180deg);background:linear-gradient(135deg,#F5EFE2 0%,#EAE0CC 100%);border:1px solid rgba(184,145,70,0.35)}
+.card-actions{margin-top:20px;display:flex;align-items:center;justify-content:center;min-height:52px}
+.btn-replay{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;border:1px solid rgba(214,180,108,0.55);background:rgba(15,27,45,0.72);color:var(--gold-soft);font-family:var(--font-serif-body);font-size:14px;letter-spacing:0.08em;cursor:pointer;opacity:0;transform:translate3d(0,8px,0);pointer-events:none;transition:opacity 0.45s ease 0.55s,transform 0.45s var(--ease-out-expo) 0.55s,background-color 0.2s ease,border-color 0.2s ease}
+.card-stage.is-opened .btn-replay{opacity:1;transform:translate3d(0,0,0);pointer-events:auto}
+.btn-replay:hover{background:rgba(214,180,108,0.16);border-color:var(--gold-soft)}
+.btn-replay:active{transform:scale(0.97)}
+.admin-corner-btn{position:fixed;right:calc(4px + var(--safe-right));bottom:calc(4px + var(--safe-bottom));z-index:30;width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:transparent;border:0;color:rgba(232,207,160,0.24);cursor:pointer;border-radius:50%;transition:color 0.25s ease,background-color 0.25s ease}
+.admin-corner-btn:hover,.admin-corner-btn:focus-visible{color:rgba(232,207,160,0.85);background:rgba(214,180,108,0.12)}
+@media (prefers-reduced-motion:reduce){.wax-seal,.wax-seal-glow,.cover-shimmer::after,.gold-particle.is-burst{animation:none !important}
+.envelope-stage,.envelope-trigger,.env-flap-wrap,.env-card-peek,.wax-seal-wrap,.card-stage,.card-cover-leaf,.interior-reveal,.btn-replay,.stage-prompt{transition-duration:0.22s !important;transition-delay:0s !important}
+.envelope-trigger.is-exiting{transform:none !important}
+.envelope-trigger.is-flap-open .env-flap-wrap{transform:none !important}
+.card-stage{transform:none !important}
+.card-stage.is-visible{transform:none !important}
+.card-stage.is-opened .card-cover-leaf{transform:none !important;opacity:0 !important}
+.interior-reveal{transform:none !important}
+}
+.admin-shell{min-height:100vh;min-height:100dvh;background:#F4EFE6;color:var(--ink-primary);font-family:var(--font-ui);padding-bottom:calc(36px + var(--safe-bottom))}
+.admin-header{position:sticky;top:0;z-index:40;background:linear-gradient(135deg,#0F1B2D 0%,#172B47 100%);color:var(--hanji-bg);border-bottom:1px solid rgba(214,180,108,0.35);padding:calc(12px + var(--safe-top)) calc(16px + var(--safe-right)) 12px calc(16px + var(--safe-left));box-shadow:0 4px 16px rgba(9,17,30,0.2)}
+.admin-header-inner{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.admin-title{margin:0;font-family:var(--font-serif-title);font-size:16.5px;font-weight:700;color:var(--gold-soft);letter-spacing:0.02em}
+.admin-top-actions{display:flex;flex-wrap:wrap;gap:8px}
+.adm-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 14px;border-radius:10px;border:1px solid transparent;font-size:13.5px;font-weight:600;cursor:pointer;text-decoration:none;line-height:1.25;transition:background-color 0.18s ease,border-color 0.18s ease,transform 0.12s ease,opacity 0.18s ease;white-space:nowrap}
+.adm-btn:active:not(:disabled){transform:scale(0.98)}
+.adm-btn:disabled,.adm-btn[aria-disabled="true"]{opacity:0.45;cursor:not-allowed}
+.adm-btn-header{min-height:48px;background:rgba(255,255,255,0.08);border-color:rgba(214,180,108,0.35);color:#F7EFE0;font-size:13px;padding:0 12px}
+.adm-btn-header:hover{background:rgba(214,180,108,0.2)}
+.adm-btn-primary{background:#0F1B2D;color:#F6E9CE;border-color:#0F1B2D}
+.adm-btn-primary:hover:not(:disabled){background:#1B2F4D}
+.adm-btn-gold{background:linear-gradient(135deg,#C8A45D 0%,#DFC07D 52%,#B58C40 100%);color:#101A2B;border-color:#B58C40}
+.adm-btn-gold:hover:not(:disabled){filter:brightness(1.04)}
+.adm-btn-outline{background:#FFFFFF;color:#18273E;border-color:#D2C7B4}
+.adm-btn-outline:hover:not(:disabled){background:#FAF6EE;border-color:#B89146}
+.adm-btn-kakao{background:#FEE500;color:#191600;border-color:#E5CD00}
+.adm-btn-kakao:hover:not(:disabled){background:#F4DC00}
+.adm-btn-danger{background:#FFF5F5;color:#B42318;border-color:#F3C4C0}
+.adm-btn-danger:hover:not(:disabled){background:#FEE4E2}
+.admin-main{max-width:1120px;margin:0 auto;padding:16px calc(16px + var(--safe-right)) 16px calc(16px + var(--safe-left));display:grid;grid-template-columns:1fr;gap:16px}
+@media (min-width:860px){.admin-main{grid-template-columns:330px 1fr;align-items:start;gap:20px;padding-top:22px}
+}
+.admin-card{background:#FFFFFF;border:1px solid #E3DACB;border-radius:14px;box-shadow:0 4px 18px rgba(15,27,45,0.05);overflow:hidden}
+.admin-panel-head{padding:14px 16px;background:#FAF6EE;border-bottom:1px solid #E8DFCF;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.admin-panel-title{margin:0;font-size:15px;font-weight:700;color:var(--ink-primary)}
+.admin-counter{font-size:13px;font-weight:600;color:var(--gold-deep)}
+.recipient-list{list-style:none;margin:0;padding:8px;display:flex;flex-direction:column;gap:6px;max-height:460px;overflow-y:auto}
+@media (min-width:860px){.recipient-list{max-height:calc(100vh - 210px)}
+}
+.recipient-item{display:flex;align-items:center;gap:8px;border:1px solid #EAE2D5;border-radius:10px;padding:4px 6px 4px 4px;background:#FFFFFF;transition:border-color 0.16s ease,background-color 0.16s ease}
+.recipient-item.is-selected{border-color:#B89146;background:#FBF7EE;box-shadow:0 0 0 1px rgba(184,145,70,0.25)}
+.recipient-select-btn{flex:1 1 auto;min-width:0;min-height:48px;padding:6px 8px;background:transparent;border:0;text-align:left;cursor:pointer;display:flex;align-items:center;gap:10px;color:var(--ink-primary)}
+.sent-badge{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;font-weight:700;color:#8A94A3;flex-shrink:0}
+.sent-badge.is-sent{color:#1F7A4C}
+.recipient-meta{min-width:0;flex:1 1 auto}
+.recipient-item-name{display:block;font-size:14.5px;font-weight:700;color:var(--ink-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.recipient-item-sub{display:block;font-size:12px;color:var(--ink-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.recipient-del-btn{flex-shrink:0;width:48px;height:48px;border-radius:8px;border:0;background:transparent;color:#9A3B36;cursor:pointer;font-size:13px;font-weight:600}
+.recipient-del-btn:hover{background:#FEECEB}
+.admin-editor-body{padding:18px 16px 20px;display:flex;flex-direction:column;gap:16px}
+@media (min-width:600px){.admin-editor-body{padding:20px 22px 24px}
+}
+.field-grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:600px){.field-grid-2{grid-template-columns:1fr 1fr}
+}
+.field-group{display:flex;flex-direction:column;gap:6px}
+.field-label{font-size:13.5px;font-weight:700;color:#25344B}
+.field-req{color:#C0392B;margin-left:3px}
+.field-input,.field-textarea{width:100%;min-height:48px;padding:11px 13px;border:1px solid #D5CCB9;border-radius:10px;background:#FFFEFC;color:var(--ink-primary);font-size:15px;line-height:1.5;transition:border-color 0.16s ease,box-shadow 0.16s ease}
+.field-textarea{min-height:144px;resize:vertical;font-family:var(--font-serif-body);line-height:1.75}
+.field-input:focus,.field-textarea:focus{outline:none;border-color:#B89146;box-shadow:0 0 0 3px rgba(214,180,108,0.25)}
+.tone-row{display:flex;flex-wrap:wrap;gap:8px}
+.tone-btn{min-height:48px;padding:0 16px;border-radius:999px;border:1px solid #D5CCB9;background:#FAF6EE;color:#2B394F;font-size:13.5px;font-weight:600;cursor:pointer;transition:all 0.16s ease}
+.tone-btn:hover{border-color:#B89146}
+.tone-btn.is-active{background:#0F1B2D;color:#F3E0A8;border-color:#0F1B2D}
+.sent-check-box{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:10px;background:#FAF6EE;border:1px solid #E7DEC9}
+.sent-check-label{display:inline-flex;align-items:center;gap:10px;min-height:48px;cursor:pointer;font-size:14.5px;font-weight:700;color:var(--ink-primary)}
+.sent-check-label input[type="checkbox"]{width:22px;height:22px;accent-color:#0F1B2D;cursor:pointer}
+.sent-time-text{font-size:13px;color:var(--ink-muted)}
+.link-box{padding:14px;border-radius:12px;background:#F8F4EC;border:1px solid #E3D8C3;display:flex;flex-direction:column;gap:10px}
+.link-row{display:flex;flex-direction:column;gap:8px}
+@media (min-width:560px){.link-row{flex-direction:row}
+}
+.link-input{flex:1 1 auto;min-height:48px;padding:10px 12px;border-radius:9px;border:1px solid #D5CCB9;background:#FFFFFF;color:#2A3547;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px}
+.send-helpers-grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:560px){.send-helpers-grid{grid-template-columns:1fr 1fr}
+}
+.helper-note{margin:0;font-size:12.5px;color:var(--ink-muted);line-height:1.5}
+.privacy-banner{margin:0;padding:11px 14px;border-radius:10px;background:#EEF3FA;border:1px solid #D3DFEE;color:#243B5C;font-size:12.5px;line-height:1.55}
+.empty-editor{padding:40px 20px;text-align:center;color:var(--ink-muted);font-size:14.5px}
+.toast{position:fixed;left:50%;bottom:calc(24px + var(--safe-bottom));transform:translate3d(-50%,16px,0);z-index:100;max-width:min(92vw,420px);padding:13px 18px;border-radius:12px;background:rgba(15,27,45,0.95);border:1px solid rgba(214,180,108,0.55);color:#FAF6EE;font-family:var(--font-ui);font-size:13.5px;line-height:1.45;text-align:center;box-shadow:0 12px 28px rgba(0,0,0,0.38);opacity:0;pointer-events:none;transition:opacity 0.25s ease,transform 0.25s var(--ease-out-expo)}
+.toast.is-show{opacity:1;transform:translate3d(-50%,0,0)}
+@media (max-width:370px){.cover-year{font-size:34px}
+.cover-kr{font-size:15.5px}
+.interior-recipient{font-size:20px}
+.interior-message{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+<defs>
+<filter id="hanji-noise-filter" x="0%" y="0%" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.72 0.85" numOctaves="3" seed="17" result="noise"/>
+<feColorMatrix type="matrix" values="
+0.18 0 0 0 0.78
+0 0.16 0 0 0.74
+0 0 0.12 0 0.65
+0 0 0 0.32 0" in="noise" result="coloredNoise"/>
+</filter>
+<filter id="cover-noise-filter" x="0%" y="0%" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.88" numOctaves="2" seed="7" result="cNoise"/>
+<feColorMatrix type="saturate" values="0" in="cNoise"/>
+</filter>
+</defs>
+</svg>
+<main id="recipient-view" class="recipient-shell hidden" aria-label="2027 신년인사 카드">
+<div class="stage-wrap">
+<section id="envelope-stage" class="envelope-stage" aria-label="신년인사 봉투">
+<div id="envelope-trigger"
+class="envelope-trigger"
+role="button"
+tabindex="0"
+aria-label="봉투를 눌러 2027 신년인사 카드 열기">
+<div class="env-body-shadow" aria-hidden="true"></div>
+<div class="env-back" aria-hidden="true">
+<div class="env-inner-lining"></div>
+</div>
+<div class="env-slit-glow" aria-hidden="true"></div>
+<div class="env-card-peek" aria-hidden="true">
+<span class="env-card-peek-year">2027</span>
+</div>
+<div class="env-front-pocket" aria-hidden="true">
+<svg viewBox="0 0 360 248" preserveAspectRatio="none">
+<defs>
+<linearGradient id="envSideLeft" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#172B47"/>
+<stop offset="100%" stop-color="#0E1B2E"/>
+</linearGradient>
+<linearGradient id="envSideRight" x1="1" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#152741"/>
+<stop offset="100%" stop-color="#0C1728"/>
+</linearGradient>
+<linearGradient id="envBottom" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#192E4D"/>
+<stop offset="100%" stop-color="#0E1B2E"/>
+</linearGradient>
+<linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#C8A45D"/>
+<stop offset="48%" stop-color="#F3E0A8"/>
+<stop offset="100%" stop-color="#B89146"/>
+</linearGradient>
+</defs>
+<polygon points="0,0 184,132 0,248" fill="url(#envSideLeft)"/>
+<polygon points="360,0 176,132 360,248" fill="url(#envSideRight)"/>
+<polyline points="0,0 180,130 360,0" fill="none" stroke="rgba(214,180,108,0.22)" stroke-width="1"/>
+<polygon points="0,248 180,114 360,248" fill="url(#envBottom)"/>
+<polyline points="2,247 180,116 358,247" fill="none" stroke="rgba(214,180,108,0.34)" stroke-width="1"/>
+<rect x="7" y="7" width="346" height="234" rx="3" fill="none" stroke="url(#goldTrim)" stroke-opacity="0.48" stroke-width="1"/>
+</svg>
+</div>
+<div class="env-flap-wrap" aria-hidden="true">
+<div class="env-flap-face env-flap-outside">
+<svg viewBox="0 0 360 154" preserveAspectRatio="none">
+<defs>
+<linearGradient id="flapOuterGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1A3050"/>
+<stop offset="100%" stop-color="#112036"/>
+</linearGradient>
+<linearGradient id="flapGoldStroke" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#C8A45D"/>
+<stop offset="50%" stop-color="#F3E0A8"/>
+<stop offset="100%" stop-color="#B89146"/>
+</linearGradient>
+</defs>
+<path d="M0,0 L360,0 L189,144 Q180,151 171,144 Z" fill="url(#flapOuterGrad)"/>
+<path d="M8,6 L352,6 L186,139 Q180,144 174,139 Z" fill="none" stroke="url(#flapGoldStroke)" stroke-opacity="0.62" stroke-width="1.1"/>
+<path d="M0,0 L171,144 Q180,151 189,144 L360,0" fill="none" stroke="rgba(3,8,18,0.45)" stroke-width="1.5"/>
+</svg>
+</div>
+<div class="env-flap-face env-flap-inside">
+<svg viewBox="0 0 360 154" preserveAspectRatio="none">
+<defs>
+<linearGradient id="flapInnerGold" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#C8A45D"/>
+<stop offset="48%" stop-color="#F3E0A8"/>
+<stop offset="100%" stop-color="#B89146"/>
+</linearGradient>
+</defs>
+<path d="M0,0 L360,0 L189,144 Q180,151 171,144 Z" fill="url(#flapInnerGold)"/>
+<path d="M14,8 L346,8 L185,135 Q180,139 175,135 Z" fill="none" stroke="rgba(122,90,32,0.38)" stroke-width="1"/>
+<circle cx="180" cy="72" r="20" fill="none" stroke="rgba(122,90,32,0.28)" stroke-width="0.9"/>
+<circle cx="180" cy="72" r="14" fill="none" stroke="rgba(255,250,235,0.45)" stroke-width="0.7"/>
+</svg>
+</div>
+</div>
+<div id="wax-seal-wrap" class="wax-seal-wrap" aria-hidden="true">
+<div class="wax-seal-glow"></div>
+<div class="wax-seal">
+<svg viewBox="0 0 88 88">
+<defs>
+<linearGradient id="waxGoldOuter" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#DFC17B"/>
+<stop offset="42%" stop-color="#F6E6B6"/>
+<stop offset="76%" stop-color="#C59F54"/>
+<stop offset="100%" stop-color="#9E7934"/>
+</linearGradient>
+<linearGradient id="waxGoldInner" x1="1" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#B58E43"/>
+<stop offset="50%" stop-color="#ECD69A"/>
+<stop offset="100%" stop-color="#9A742F"/>
+</linearGradient>
+</defs>
+<path d="M44,4 C51,3 58,6 64,9 C71,13 77,19 80,26 C84,34 85,43 83,51 C81,60 76,68 69,74 C62,80 53,84 44,84 C35,84 26,81 19,75 C11,69 6,60 5,50 C3,41 5,31 10,23 C15,15 23,10 31,7 C35,5 40,4 44,4 Z"
+fill="url(#waxGoldOuter)"/>
+<circle cx="44" cy="44" r="31" fill="url(#waxGoldInner)" stroke="#FFF4D1" stroke-opacity="0.55" stroke-width="1.2"/>
+<circle cx="44" cy="44" r="26.5" fill="none" stroke="#856224" stroke-opacity="0.5" stroke-width="0.9"/>
+<circle cx="44" cy="22" r="1.3" fill="#6F511C" opacity="0.72"/>
+<circle cx="44" cy="66" r="1.3" fill="#6F511C" opacity="0.72"/>
+<text x="44" y="49.5" text-anchor="middle"
+font-family="'Noto Serif KR','Gowun Batang',Georgia,serif"
+font-size="16.5" font-weight="700" letter-spacing="1.4"
+fill="#5C4113">2027</text>
+</svg>
+</div>
+</div>
+<div id="particles-layer" class="particles-layer" aria-hidden="true"></div>
+</div>
+<p id="envelope-prompt" class="stage-prompt">봉투를 눌러 열어주세요</p>
+</section>
+<section id="card-stage" class="card-stage hidden" aria-label="2027 신년인사 카드 본문">
+<div class="card-book-viewport">
+<article class="card-interior" aria-label="신년 인사말 내용">
+<div class="hanji-texture-layer" aria-hidden="true">
+<svg viewBox="0 0 360 520" preserveAspectRatio="none">
+<rect width="360" height="520" filter="url(#hanji-noise-filter)"/>
+</svg>
+</div>
+<div class="interior-inner">
+<header class="interior-header interior-reveal reveal-1">
+<svg class="interior-crest" viewBox="0 0 48 22" aria-hidden="true">
+<defs>
+<linearGradient id="crestGold" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#C8A45D"/>
+<stop offset="50%" stop-color="#E5C882"/>
+<stop offset="100%" stop-color="#9E7934"/>
+</linearGradient>
+</defs>
+<path d="M4,18 Q16,10 24,14 Q32,10 44,18" fill="none" stroke="url(#crestGold)" stroke-width="1.1"/>
+<circle cx="24" cy="9" r="4" fill="none" stroke="url(#crestGold)" stroke-width="1"/>
+<line x1="24" y1="1.5" x2="24" y2="3.5" stroke="url(#crestGold)" stroke-width="0.9"/>
+<line x1="17.5" y1="4" x2="19" y2="5.4" stroke="url(#crestGold)" stroke-width="0.9"/>
+<line x1="30.5" y1="4" x2="29" y2="5.4" stroke="url(#crestGold)" stroke-width="0.9"/>
+</svg>
+<span class="interior-kicker">2027 · 새해 인사</span>
+</header>
+<h1 id="card-recipient-name" class="interior-recipient interior-reveal reveal-2">홍길동 님께</h1>
+<div class="interior-message-scroll interior-reveal reveal-3" tabindex="0" aria-label="인사말 본문">
+<p id="card-message-body" class="interior-message"></p>
+</div>
+<footer class="interior-signature-wrap interior-reveal reveal-4">
+<span id="card-signature-text" class="interior-signature">강윤성 드림</span>
+<span class="signature-seal" aria-hidden="true">福</span>
+</footer>
+</div>
+</article>
+<div id="card-cover-leaf"
+class="card-cover-leaf"
+role="button"
+tabindex="0"
+aria-label="카드를 눌러 새해 인사말 펼쳐보기">
+<div class="card-cover-front">
+<div class="cover-grain" aria-hidden="true">
+<svg viewBox="0 0 360 520" preserveAspectRatio="none">
+<rect width="360" height="520" filter="url(#cover-noise-filter)"/>
+</svg>
+</div>
+<div class="cover-frame-outer" aria-hidden="true"></div>
+<div class="cover-frame-inner" aria-hidden="true"></div>
+<div class="cover-shimmer" aria-hidden="true"></div>
+<div class="cover-art-wrap" aria-hidden="true">
+<svg class="cover-art-svg" viewBox="0 0 300 240" fill="none">
+<defs>
+<linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#C8A45D"/>
+<stop offset="48%" stop-color="#F3E0A8"/>
+<stop offset="100%" stop-color="#B89146"/>
+</linearGradient>
+<linearGradient id="goldLineSoft" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#F3E0A8" stop-opacity="0.88"/>
+<stop offset="100%" stop-color="#C8A45D" stop-opacity="0.18"/>
+</linearGradient>
+<radialGradient id="sunHalo" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#F3E0A8" stop-opacity="0.34"/>
+<stop offset="55%" stop-color="#D6B46C" stop-opacity="0.1"/>
+<stop offset="100%" stop-color="#0F1B2D" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="ridgeFill1" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#223B5E" stop-opacity="0.72"/>
+<stop offset="68%" stop-color="#112036" stop-opacity="0.45"/>
+<stop offset="100%" stop-color="#0F1B2D" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="ridgeFill2" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1A2F4E" stop-opacity="0.82"/>
+<stop offset="72%" stop-color="#0F1B2D" stop-opacity="0.38"/>
+<stop offset="100%" stop-color="#0F1B2D" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path d="M12,26 L12,12 L26,12" stroke="url(#goldLine)" stroke-width="0.9" stroke-opacity="0.55"/>
+<path d="M274,12 L288,12 L288,26" stroke="url(#goldLine)" stroke-width="0.9" stroke-opacity="0.55"/>
+<circle cx="150" cy="118" r="76" fill="url(#sunHalo)"/>
+<g stroke="url(#goldLineSoft)" stroke-width="0.75" stroke-linecap="round" opacity="0.75">
+<line x1="150" y1="30" x2="150" y2="66"/>
+<line x1="118" y1="37" x2="132" y2="70"/>
+<line x1="182" y1="37" x2="168" y2="70"/>
+<line x1="90" y1="54" x2="115" y2="81"/>
+<line x1="210" y1="54" x2="185" y2="81"/>
+<line x1="70" y1="78" x2="103" y2="96"/>
+<line x1="230" y1="78" x2="197" y2="96"/>
+<line x1="58" y1="106" x2="96" y2="112"/>
+<line x1="242" y1="106" x2="204" y2="112"/>
+</g>
+<circle cx="150" cy="118" r="46" stroke="url(#goldLine)" stroke-width="0.5" stroke-opacity="0.32" stroke-dasharray="2 4"/>
+<circle cx="150" cy="118" r="32" fill="rgba(243,224,168,0.12)" stroke="url(#goldLine)" stroke-width="1.25"/>
+<circle cx="150" cy="118" r="27" stroke="url(#goldLine)" stroke-width="0.55" stroke-opacity="0.65"/>
+<path d="M18,170 C54,142 82,134 116,149 C142,160 166,136 198,144 C228,151 255,134 284,158 L284,218 L18,218 Z"
+fill="url(#ridgeFill1)"/>
+<path d="M18,170 C54,142 82,134 116,149 C142,160 166,136 198,144 C228,151 255,134 284,158"
+stroke="url(#goldLine)" stroke-width="1" stroke-opacity="0.72"/>
+<path d="M16,189 C52,168 88,162 128,176 C164,189 194,162 232,169 C254,173 270,180 284,186 L284,222 L16,222 Z"
+fill="url(#ridgeFill2)"/>
+<path d="M16,189 C52,168 88,162 128,176 C164,189 194,162 232,169 C254,173 270,180 284,186"
+stroke="url(#goldLine)" stroke-width="1.15" stroke-opacity="0.88"/>
+<path d="M22,208 C72,193 116,196 158,205 C200,214 238,197 278,206"
+stroke="url(#goldLine)" stroke-width="0.9" stroke-opacity="0.65"/>
+<path d="M44,220 C96,210 144,216 192,213 C224,211 248,216 268,220"
+stroke="url(#goldLine)" stroke-width="0.65" stroke-opacity="0.45"/>
+<g stroke="url(#goldLine)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M288,30 C266,42 246,44 226,58 C210,69 196,73 176,79" stroke-width="1.25"/>
+<path d="M248,46 C238,34 226,28 214,26" stroke-width="0.9"/>
+<path d="M228,57 C222,70 214,80 202,88" stroke-width="0.85"/>
+<path d="M204,70 C196,60 188,54 178,51" stroke-width="0.8"/>
+<g transform="translate(226,57)">
+<circle cx="0" cy="-4.2" r="2.6" fill="#0F1B2D" stroke-width="0.85"/>
+<circle cx="4" cy="-1.3" r="2.6" fill="#0F1B2D" stroke-width="0.85"/>
+<circle cx="2.5" cy="3.4" r="2.6" fill="#0F1B2D" stroke-width="0.85"/>
+<circle cx="-2.5" cy="3.4" r="2.6" fill="#0F1B2D" stroke-width="0.85"/>
+<circle cx="-4" cy="-1.3" r="2.6" fill="#0F1B2D" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="1.3" fill="#F3E0A8" stroke="none"/>
+</g>
+<g transform="translate(184,76) scale(0.84)">
+<circle cx="0" cy="-4.2" r="2.6" fill="#0F1B2D" stroke-width="0.9"/>
+<circle cx="4" cy="-1.3" r="2.6" fill="#0F1B2D" stroke-width="0.9"/>
+<circle cx="2.5" cy="3.4" r="2.6" fill="#0F1B2D" stroke-width="0.9"/>
+<circle cx="-2.5" cy="3.4" r="2.6" fill="#0F1B2D" stroke-width="0.9"/>
+<circle cx="-4" cy="-1.3" r="2.6" fill="#0F1B2D" stroke-width="0.9"/>
+<circle cx="0" cy="0" r="1.3" fill="#F3E0A8" stroke="none"/>
+</g>
+<g transform="translate(216,28) scale(0.75)">
+<circle cx="0" cy="-4.2" r="2.6" fill="#0F1B2D" stroke-width="0.95"/>
+<circle cx="4" cy="-1.3" r="2.6" fill="#0F1B2D" stroke-width="0.95"/>
+<circle cx="2.5" cy="3.4" r="2.6" fill="#0F1B2D" stroke-width="0.95"/>
+<circle cx="-2.5" cy="3.4" r="2.6" fill="#0F1B2D" stroke-width="0.95"/>
+<circle cx="-4" cy="-1.3" r="2.6" fill="#0F1B2D" stroke-width="0.95"/>
+<circle cx="0" cy="0" r="1.3" fill="#F3E0A8" stroke="none"/>
+</g>
+<circle cx="201" cy="88" r="2.2" fill="#F3E0A8" stroke-width="0.7"/>
+<circle cx="176" cy="51" r="2" fill="#E8CFA0" stroke-width="0.7"/>
+<circle cx="258" cy="38" r="1.9" fill="#E8CFA0" stroke-width="0.7"/>
+</g>
+</svg>
+</div>
+<div class="cover-typo">
+<p class="cover-year">2027</p>
+<p class="cover-en">HAPPY NEW YEAR</p>
+<div class="cover-divider" aria-hidden="true">
+<span class="cover-divider-line"></span>
+<span class="cover-divider-dot"></span>
+<span class="cover-divider-line"></span>
+</div>
+<p class="cover-kr">새해 복 많이 받으세요</p>
+</div>
+</div>
+<div class="card-cover-back" aria-hidden="true"></div>
+</div>
+</div>
+<p id="card-prompt" class="stage-prompt">카드를 눌러 펼쳐보세요</p>
+<div class="card-actions">
+<button type="button" id="btn-replay" class="btn-replay" aria-label="처음 봉투 화면부터 다시 보기">
+<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polyline points="1 4 1 10 7 10"></polyline>
+<path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+</svg>
+<span>다시 보기</span>
+</button>
+</div>
+</section>
+</div>
+<button type="button" id="btn-open-admin" class="admin-corner-btn" aria-label="관리자 모드" title="관리자 모드">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<circle cx="12" cy="12" r="3"></circle>
+<path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+</svg>
+</button>
+</main>
+<div id="admin-view" class="admin-shell hidden">
+<header class="admin-header">
+<div class="admin-header-inner">
+<h1 class="admin-title">[보스 전용] 2027 신년카드 관리 · 발송 도우미</h1>
+<div class="admin-top-actions">
+<a id="adm-preview-recipient" class="adm-btn adm-btn-header" href="#">수신자 화면 미리보기</a>
+<button type="button" id="adm-csv-import-btn" class="adm-btn adm-btn-header">CSV 불러오기</button>
+<button type="button" id="adm-csv-export-btn" class="adm-btn adm-btn-header">CSV 백업(내보내기)</button>
+<input type="file" id="adm-csv-file" accept=".csv,text/csv" class="hidden" aria-label="CSV 파일 선택">
+</div>
+</div>
+</header>
+<main class="admin-main">
+<section class="admin-card" aria-label="대상자 목록">
+<div class="admin-panel-head">
+<div>
+<h2 class="admin-panel-title">대상자 목록</h2>
+<div id="adm-sent-counter" class="admin-counter">(0/0 발송 완료)</div>
+</div>
+<button type="button" id="adm-add-btn" class="adm-btn adm-btn-primary">+ 추가</button>
+</div>
+<ul id="adm-recipient-list" class="recipient-list" aria-label="등록된 대상자"></ul>
+</section>
+<section class="admin-card" aria-label="대상자 편집 및 발송 도우미">
+<div class="admin-panel-head">
+<h2 class="admin-panel-title">카드 작성 · 개별 발송 도우미</h2>
+<span id="adm-autosave-status" class="admin-counter">자동 저장됨</span>
+</div>
+<div id="adm-empty-editor" class="empty-editor hidden">
+대상자를 선택하거나 상단의 <strong>+ 추가</strong> 버튼을 눌러 새 카드를 작성해 주세요.
+</div>
+<div id="adm-editor-body" class="admin-editor-body">
+<p class="privacy-banner">
+모든 대상자 정보는 현재 기기의 브라우저 저장소(localStorage)에만 보관되며 외부 서버로 전송되지 않습니다. 일괄 자동 발송 없이 대상자별로 직접 확인 후 전송할 수 있습니다.
+</p>
+<div class="field-grid field-grid-2">
+<div class="field-group">
+<label for="f-name" class="field-label">받는 분 이름(호칭)<span class="field-req">*</span></label>
+<input type="text" id="f-name" class="field-input" placeholder="예: 홍길동 또는 김대표" autocomplete="off">
+</div>
+<div class="field-group">
+<label for="f-signature" class="field-label">서명</label>
+<input type="text" id="f-signature" class="field-input" placeholder="강윤성 드림" autocomplete="off">
+</div>
+</div>
+<div class="field-grid field-grid-2">
+<div class="field-group">
+<label for="f-phone" class="field-label">연락처 (선택)</label>
+<input type="tel" id="f-phone" class="field-input" placeholder="010-0000-0000" autocomplete="off">
+</div>
+<div class="field-group">
+<label for="f-email" class="field-label">이메일 (선택)</label>
+<input type="email" id="f-email" class="field-input" placeholder="example@domain.com" autocomplete="off">
+</div>
+</div>
+<div class="field-group">
+<span class="field-label">관계 톤 프리셋 (선택 시 기본 인사말 자동 채움)</span>
+<div id="f-tone-group" class="tone-row" role="group" aria-label="관계 톤 선택">
+<button type="button" class="tone-btn" data-tone="격식">격식</button>
+<button type="button" class="tone-btn" data-tone="비즈니스">비즈니스</button>
+<button type="button" class="tone-btn" data-tone="친근">친근</button>
+<button type="button" class="tone-btn" data-tone="가족">가족</button>
+</div>
+</div>
+<div class="field-group">
+<label for="f-message" class="field-label">맞춤 인사말<span class="field-req">*</span></label>
+<textarea id="f-message" class="field-textarea" placeholder="마음을 담은 2027년 신년 인사말을 입력해 주세요."></textarea>
+</div>
+<div class="sent-check-box">
+<label class="sent-check-label">
+<input type="checkbox" id="f-sent">
+<span>발송 완료</span>
+</label>
+<span id="f-sent-at" class="sent-time-text">미발송</span>
+</div>
+<div class="link-box">
+<label for="f-card-link" class="field-label">대상자 전용 카드 링크 (자동 생성)</label>
+<div class="link-row">
+<input type="text" id="f-card-link" class="link-input" readonly aria-label="대상자 전용 카드 링크">
+<button type="button" id="adm-copy-link-btn" class="adm-btn adm-btn-gold">링크 복사</button>
+</div>
+<p id="f-link-hint" class="helper-note"></p>
+</div>
+<div class="field-group">
+<span class="field-label">원클릭 발송 도우미</span>
+<div class="send-helpers-grid">
+<button type="button" id="adm-open-preview-btn" class="adm-btn adm-btn-outline">미리보기 (새 탭)</button>
+<button type="button" id="adm-copy-kakao-btn" class="adm-btn adm-btn-kakao">카톡용 문구+링크 복사</button>
+<button type="button" id="adm-open-sms-btn" class="adm-btn adm-btn-outline">문자 앱 열기</button>
+<button type="button" id="adm-open-mail-btn" class="adm-btn adm-btn-outline">메일 열기</button>
+</div>
+<p id="adm-channel-hint" class="helper-note"></p>
+</div>
+</div>
+</section>
+</main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script>
+(function () {
+'use strict';
+/* =========================================================
+CONSTANTS & TEMPLATES
+========================================================= */
+var STORAGE_KEY = 'ny2027_admin_v1';
+var DEFAULT_SIGNATURE = '강윤성 드림';
+var TONE_TEMPLATES = {
+'격식':
+'다사다난했던 한 해를 보내고,\n' +
+'희망찬 2027년 새해가 밝았습니다.\n\n' +
+'지난 한 해 베풀어 주신 깊은 관심과 배려에\n' +
+'진심으로 감사드립니다.\n\n' +
+'새해에는 뜻하시는 모든 일이 순조롭게 이루어지시고,\n' +
+'가정에 건강과 평안이 늘 함께하시기를 기원합니다.\n\n' +
+'새해 복 많이 받으십시오.',
+'비즈니스':
+'안녕하십니까. 2027년 새해가 밝았습니다.\n\n' +
+'지난 한 해 함께해 주신 신뢰와 협력에\n' +
+'깊은 감사의 말씀을 전합니다.\n\n' +
+'올해도 변함없이 좋은 인연 이어가며\n' +
+'더 큰 성과와 도약을 이루는 한 해가 되기를 바랍니다.\n\n' +
+'귀사의 무궁한 발전과 건승을 기원합니다.',
+'친근':
+'어느덧 2027년 새해가 밝았네요!\n\n' +
+'지난 한 해 동안 함께 웃고 응원해 주셔서\n' +
+'덕분에 참 든든하고 감사했습니다.\n\n' +
+'올 한 해는 바라는 일 모두 술술 풀리고,\n' +
+'건강하고 행복한 날들이 가득하기를 바랄게요.\n\n' +
+'새해 복 많이 받으시고, 조만간 반갑게 뵈어요!',
+'가족':
+'사랑하는 가족과 함께 맞이하는 2027년 새해입니다.\n\n' +
+'늘 곁에서 힘이 되어 주고\n' +
+'따뜻한 마음 나누어 주어 고맙습니다.\n\n' +
+'올해도 무엇보다 건강이 최우선인 거 아시죠?\n' +
+'우리 집안에 웃음과 평안이 가득한\n' +
+'복된 한 해가 되기를 소망합니다.\n\n' +
+'새해 복 많이 받으세요!'
+};
+var SAMPLE_CARD = {
+n: '홍길동',
+m: TONE_TEMPLATES['격식'],
+s: DEFAULT_SIGNATURE
+};
+/* =========================================================
+UTILITIES (STRICT ES2017 COMPATIBLE)
+========================================================= */
+function $(id) {
+return document.getElementById(id);
+}
+function utf8ToBytes(str) {
+var bytes = [];
+var i, c, c2;
+for (i = 0; i < str.length; i++) {
+c = str.charCodeAt(i);
+if (c < 0x80) {
+bytes.push(c);
+} else if (c < 0x800) {
+bytes.push(0xc0 | (c >> 6), 0x80 | (c & 0x3f));
+} else if (c >= 0xd800 && c <= 0xdbff && i + 1 < str.length) {
+c2 = str.charCodeAt(++i);
+c = 0x10000 + (((c & 0x3ff) << 10) | (c2 & 0x3ff));
+bytes.push(
+0xf0 | (c >> 18),
+0x80 | ((c >> 12) & 0x3f),
+0x80 | ((c >> 6) & 0x3f),
+0x80 | (c & 0x3f)
+);
+} else {
+bytes.push(
+0xe0 | (c >> 12),
+0x80 | ((c >> 6) & 0x3f),
+0x80 | (c & 0x3f)
+);
+}
+}
+return bytes;
+}
+function bytesToUtf8(bytes) {
+var out = '';
+var i = 0;
+var len = bytes.length;
+var c, c2, c3, c4, cp;
+while (i < len) {
+c = bytes[i++];
+if (c < 0x80) {
+out += String.fromCharCode(c);
+} else if ((c & 0xe0) === 0xc0) {
+if (i >= len) { throw new Error('Invalid UTF-8'); }
+c2 = bytes[i++];
+out += String.fromCharCode(((c & 0x1f) << 6) | (c2 & 0x3f));
+} else if ((c & 0xf0) === 0xe0) {
+if (i + 1 >= len) { throw new Error('Invalid UTF-8'); }
+c2 = bytes[i++];
+c3 = bytes[i++];
+out += String.fromCharCode(((c & 0x0f) << 12) | ((c2 & 0x3f) << 6) | (c3 & 0x3f));
+} else if ((c & 0xf8) === 0xf0) {
+if (i + 2 >= len) { throw new Error('Invalid UTF-8'); }
+c2 = bytes[i++];
+c3 = bytes[i++];
+c4 = bytes[i++];
+cp = (((c & 0x07) << 18) | ((c2 & 0x3f) << 12) | ((c3 & 0x3f) << 6) | (c4 & 0x3f)) - 0x10000;
+out += String.fromCharCode(0xd800 + (cp >> 10), 0xdc00 + (cp & 0x3ff));
+} else {
+throw new Error('Invalid UTF-8');
+}
+}
+return out;
+}
+function encodeBase64Url(str) {
+var bytes = utf8ToBytes(str);
+var binary = '';
+var i;
+for (i = 0; i < bytes.length; i++) {
+binary += String.fromCharCode(bytes[i]);
+}
+return btoa(binary)
+.replace(/\+/g, '-')
+.replace(/\//g, '_')
+.replace(/=+$/g, '');
+}
+function decodeBase64Url(b64url) {
+var base64 = b64url.replace(/-/g, '+').replace(/_/g, '/');
+var pad = base64.length % 4;
+if (pad === 2) {
+base64 += '==';
+} else if (pad === 3) {
+base64 += '=';
+} else if (pad === 1) {
+throw new Error('Invalid base64url length');
+}
+var binary = atob(base64);
+var bytes = new Array(binary.length);
+var i;
+for (i = 0; i < binary.length; i++) {
+bytes[i] = binary.charCodeAt(i);
+}
+return bytesToUtf8(bytes);
+}
+function encodeCardData(obj) {
+var payload = {
+n: String(obj.n || '').trim(),
+m: String(obj.m || ''),
+s: String(obj.s || DEFAULT_SIGNATURE).trim() || DEFAULT_SIGNATURE
+};
+return encodeBase64Url(JSON.stringify(payload));
+}
+function decodeCardDataFromHash(hashStr) {
+if (!hashStr) { return null; }
+var cleaned = hashStr.charAt(0) === '#' ? hashStr.slice(1) : hashStr;
+var match = /(?:^|&)d=([^&]+)/.exec(cleaned);
+if (!match || !match[1]) { return null; }
+try {
+var jsonStr = decodeBase64Url(match[1]);
+var parsed = JSON.parse(jsonStr);
+if (!parsed || typeof parsed !== 'object') { return null; }
+var n = typeof parsed.n === 'string' ? parsed.n.trim() : '';
+var m = typeof parsed.m === 'string' ? parsed.m.trim() : '';
+var s = typeof parsed.s === 'string' ? parsed.s.trim() : '';
+if (!n && !m) { return null; }
+return {
+n: n || SAMPLE_CARD.n,
+m: m || SAMPLE_CARD.m,
+s: s || DEFAULT_SIGNATURE
+};
+} catch (e) {
+return null;
+}
+}
+function formatSalutation(name) {
+var trimmed = String(name || '').trim();
+if (!trimmed) { return SAMPLE_CARD.n + ' 님께'; }
+if (trimmed.slice(-2) === '님께') { return trimmed; }
+if (trimmed.slice(-1) === '님') { return trimmed + '께'; }
+return trimmed + ' 님께';
+}
+function getBaseUrl() {
+var href = window.location.href;
+var hashIdx = href.indexOf('#');
+if (hashIdx !== -1) {
+href = href.slice(0, hashIdx);
+}
+var queryIdx = href.indexOf('?');
+if (queryIdx !== -1) {
+href = href.slice(0, queryIdx);
+}
+return href;
+}
+function isAdminMode() {
+var search = window.location.search || '';
+return /(?:^\?|&)mode=admin(?:&|$)/.test(search);
+}
+function prefersReducedMotion() {
+if (window.matchMedia) {
+return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+return false;
+}
+function formatNowTimestamp() {
+var d = new Date();
+function pad2(v) { return v < 10 ? '0' + v : String(v); }
+return d.getFullYear() + '-' +
+pad2(d.getMonth() + 1) + '-' +
+pad2(d.getDate()) + ' ' +
+pad2(d.getHours()) + ':' +
+pad2(d.getMinutes());
+}
+function makeId() {
+return 'r_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 7);
+}
+var toastTimer = null;
+function showToast(msg) {
+var el = $('toast');
+if (!el) { return; }
+el.textContent = msg;
+el.classList.add('is-show');
+if (toastTimer) {
+clearTimeout(toastTimer);
+}
+toastTimer = setTimeout(function () {
+el.classList.remove('is-show');
+}, 2800);
+}
+function copyToClipboard(text, onSuccess, onError) {
+function fallbackCopy() {
+var ta = document.createElement('textarea');
+ta.value = text;
+ta.setAttribute('readonly', '');
+ta.style.position = 'fixed';
+ta.style.top = '-9999px';
+ta.style.left = '-9999px';
+document.body.appendChild(ta);
+ta.focus();
+ta.select();
+try {
+ta.setSelectionRange(0, text.length);
+} catch (e) {}
+var ok = false;
+try {
+ok = document.execCommand('copy');
+} catch (e) {
+ok = false;
+}
+document.body.removeChild(ta);
+if (ok) {
+if (onSuccess) { onSuccess(); }
+} else {
+if (onError) { onError(); }
+}
+}
+if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+navigator.clipboard.writeText(text).then(function () {
+if (onSuccess) { onSuccess(); }
+}, function () {
+fallbackCopy();
+});
+} else {
+fallbackCopy();
+}
+}
+function bindActivateKey(el, handler) {
+el.addEventListener('keydown', function (e) {
+var key = e.key || e.keyCode;
+if (key === 'Enter' || key === ' ' || key === 'Spacebar' || key === 13 || key === 32) {
+e.preventDefault();
+handler();
+}
+});
+}
+/* =========================================================
+RECIPIENT MODE CONTROLLER
+========================================================= */
+function initRecipientMode() {
+var view = $('recipient-view');
+view.classList.remove('hidden');
+var envelopeStage = $('envelope-stage');
+var envelopeTrigger = $('envelope-trigger');
+var waxSealWrap = $('wax-seal-wrap');
+var particlesLayer = $('particles-layer');
+var envelopePrompt = $('envelope-prompt');
+var cardStage = $('card-stage');
+var cardCoverLeaf = $('card-cover-leaf');
+var cardPrompt = $('card-prompt');
+var btnReplay = $('btn-replay');
+var btnOpenAdmin = $('btn-open-admin');
+var recipientNameEl = $('card-recipient-name');
+var messageBodyEl = $('card-message-body');
+var signatureTextEl = $('card-signature-text');
+var stage = 1; // 1: closed envelope, 2: card front, 3: card opened
+var isAnimating = false;
+var activeTimers = [];
+function schedule(fn, delay) {
+var id = setTimeout(fn, delay);
+activeTimers.push(id);
+return id;
+}
+function clearAllTimers() {
+var i;
+for (i = 0; i < activeTimers.length; i++) {
+clearTimeout(activeTimers[i]);
+}
+activeTimers = [];
+}
+function applyCardFromHash() {
+var decoded = decodeCardDataFromHash(window.location.hash);
+var data = decoded || SAMPLE_CARD;
+recipientNameEl.textContent = formatSalutation(data.n);
+messageBodyEl.textContent = data.m;
+signatureTextEl.textContent = data.s || DEFAULT_SIGNATURE;
+}
+function spawnGoldParticles() {
+particlesLayer.innerHTML = '';
+if (prefersReducedMotion()) { return; }
+var count = 16;
+var i, p, size, x0, x1, y1, rot, delay, dur;
+for (i = 0; i < count; i++) {
+p = document.createElement('span');
+p.className = 'gold-particle';
+size = 3 + (i % 4) * 1.4;
+x0 = ((i / (count - 1)) - 0.5) * 210;
+x1 = x0 + (((i % 2 === 0 ? 1 : -1) * (18 + (i * 7) % 44)));
+y1 = -(75 + ((i * 19) % 95));
+rot = ((i % 2 === 0 ? 1 : -1) * (55 + (i * 23) % 140));
+delay = ((i % 5) * 0.035).toFixed(3) + 's';
+dur = (0.42 + (i % 4) * 0.08).toFixed(2) + 's';
+p.style.width = size + 'px';
+p.style.height = (i % 3 === 0 ? size * 0.65 : size) + 'px';
+p.style.setProperty('--p-x0', x0.toFixed(1) + 'px');
+p.style.setProperty('--p-x1', x1.toFixed(1) + 'px');
+p.style.setProperty('--p-y1', y1.toFixed(1) + 'px');
+p.style.setProperty('--p-rot', rot + 'deg');
+p.style.setProperty('--p-delay', delay);
+p.style.setProperty('--p-dur', dur);
+particlesLayer.appendChild(p);
+}
+void particlesLayer.offsetWidth;
+var children = particlesLayer.children;
+for (i = 0; i < children.length; i++) {
+children[i].classList.add('is-burst');
+}
+}
+function openEnvelope() {
+if (stage !== 1 || isAnimating) { return; }
+isAnimating = true;
+if (navigator && typeof navigator.vibrate === 'function') {
+try { navigator.vibrate(15); } catch (e) {}
+}
+if (prefersReducedMotion()) {
+envelopePrompt.classList.add('is-hidden');
+envelopeStage.classList.add('is-leaving');
+schedule(function () {
+envelopeStage.classList.add('hidden');
+cardStage.classList.remove('hidden');
+void cardStage.offsetWidth;
+cardStage.classList.add('is-visible');
+stage = 2;
+isAnimating = false;
+cardCoverLeaf.focus();
+}, 200);
+return;
+}
+envelopePrompt.classList.add('is-hidden');
+waxSealWrap.classList.add('is-pressed');
+schedule(function () {
+waxSealWrap.classList.remove('is-pressed');
+waxSealWrap.classList.add('is-lifted');
+}, 90);
+schedule(function () {
+envelopeTrigger.classList.add('is-opening');
+envelopeTrigger.classList.add('is-flap-open');
+spawnGoldParticles();
+}, 250);
+schedule(function () {
+envelopeTrigger.classList.add('is-flap-behind');
+envelopeTrigger.classList.add('is-card-rising');
+}, 540);
+schedule(function () {
+envelopeTrigger.classList.add('is-exiting');
+}, 860);
+schedule(function () {
+envelopeStage.classList.add('hidden');
+cardStage.classList.remove('hidden');
+void cardStage.offsetWidth;
+cardStage.classList.add('is-visible');
+}, 960);
+schedule(function () {
+stage = 2;
+isAnimating = false;
+cardCoverLeaf.focus();
+}, 1280);
+}
+function openCard() {
+if (stage !== 2 || isAnimating) { return; }
+isAnimating = true;
+if (navigator && typeof navigator.vibrate === 'function') {
+try { navigator.vibrate(10); } catch (e) {}
+}
+cardPrompt.classList.add('is-hidden');
+cardStage.classList.add('is-opened');
+var doneDelay = prefersReducedMotion() ? 240 : 760;
+schedule(function () {
+stage = 3;
+isAnimating = false;
+}, doneDelay);
+}
+function resetToEnvelope() {
+clearAllTimers();
+isAnimating = false;
+stage = 1;
+cardStage.classList.remove('is-opened');
+cardStage.classList.remove('is-visible');
+cardStage.classList.add('hidden');
+cardPrompt.classList.remove('is-hidden');
+var scrollBox = document.querySelector('.interior-message-scroll');
+if (scrollBox) { scrollBox.scrollTop = 0; }
+envelopeTrigger.classList.remove('is-opening', 'is-flap-open', 'is-flap-behind', 'is-card-rising', 'is-exiting');
+waxSealWrap.classList.remove('is-pressed', 'is-lifted');
+envelopeStage.classList.remove('is-leaving', 'hidden');
+envelopePrompt.classList.remove('is-hidden');
+particlesLayer.innerHTML = '';
+envelopeTrigger.focus();
+}
+applyCardFromHash();
+envelopeTrigger.addEventListener('click', openEnvelope);
+bindActivateKey(envelopeTrigger, openEnvelope);
+cardCoverLeaf.addEventListener('click', openCard);
+bindActivateKey(cardCoverLeaf, openCard);
+btnReplay.addEventListener('click', resetToEnvelope);
+btnOpenAdmin.addEventListener('click', function () {
+var target = getBaseUrl() + '?mode=admin' + (window.location.hash || '');
+window.location.href = target;
+});
+window.addEventListener('hashchange', function () {
+applyCardFromHash();
+});
+}
+/* =========================================================
+CSV PARSER & EXPORTER (RFC 4180 + UTF-8 BOM)
+========================================================= */
+var CSV_HEADERS = ['이름', '연락처', '이메일', '관계톤', '인사말', '서명', '발송완료', '발송일시'];
+function csvEscapeField(val) {
+var str = String(val === null || val === undefined ? '' : val);
+if (/[",\r\n]/.test(str)) {
+return '"' + str.replace(/"/g, '""') + '"';
+}
+return str;
+}
+function exportRecipientsToCsv(list) {
+var lines = [CSV_HEADERS.map(csvEscapeField).join(',')];
+var i, r, row;
+for (i = 0; i < list.length; i++) {
+r = list[i];
+row = [
+r.name || '',
+r.phone || '',
+r.email || '',
+r.tone || '격식',
+r.message || '',
+r.signature || DEFAULT_SIGNATURE,
+r.sent ? 'Y' : 'N',
+r.sentAt || ''
+];
+lines.push(row.map(csvEscapeField).join(','));
+}
+return '\uFEFF' + lines.join('\r\n');
+}
+function parseCsvText(rawText) {
+var text = rawText || '';
+if (text.charCodeAt(0) === 0xfeff) {
+text = text.slice(1);
+}
+var rows = [];
+var row = [];
+var field = '';
+var inQuotes = false;
+var i = 0;
+var ch, next;
+while (i < text.length) {
+ch = text.charAt(i);
+if (inQuotes) {
+if (ch === '"') {
+next = text.charAt(i + 1);
+if (next === '"') {
+field += '"';
+i += 2;
+} else {
+inQuotes = false;
+i += 1;
+}
+} else {
+field += ch;
+i += 1;
+}
+} else {
+if (ch === '"') {
+inQuotes = true;
+i += 1;
+} else if (ch === ',') {
+row.push(field);
+field = '';
+i += 1;
+} else if (ch === '\r') {
+row.push(field);
+rows.push(row);
+row = [];
+field = '';
+if (text.charAt(i + 1) === '\n') {
+i += 2;
+} else {
+i += 1;
+}
+} else if (ch === '\n') {
+row.push(field);
+rows.push(row);
+row = [];
+field = '';
+i += 1;
+} else {
+field += ch;
+i += 1;
+}
+}
+}
+if (field.length > 0 || row.length > 0) {
+row.push(field);
+rows.push(row);
+}
+return rows.filter(function (r) {
+return r.some(function (cell) { return String(cell).trim() !== ''; });
+});
+}
+/* =========================================================
+ADMIN MODE CONTROLLER
+========================================================= */
+function initAdminMode() {
+var adminView = $('admin-view');
+adminView.classList.remove('hidden');
+document.title = '2027 신년카드 관리 · 발송 도우미';
+var previewLink = $('adm-preview-recipient');
+previewLink.href = getBaseUrl() + (window.location.hash || '');
+var listEl = $('adm-recipient-list');
+var counterEl = $('adm-sent-counter');
+var autosaveEl = $('adm-autosave-status');
+var addBtn = $('adm-add-btn');
+var csvImportBtn = $('adm-csv-import-btn');
+var csvExportBtn = $('adm-csv-export-btn');
+var csvFileInput = $('adm-csv-file');
+var emptyEditorEl = $('adm-empty-editor');
+var editorBodyEl = $('adm-editor-body');
+var fName = $('f-name');
+var fSignature = $('f-signature');
+var fPhone = $('f-phone');
+var fEmail = $('f-email');
+var fToneGroup = $('f-tone-group');
+var fMessage = $('f-message');
+var fSent = $('f-sent');
+var fSentAt = $('f-sent-at');
+var fCardLink = $('f-card-link');
+var fLinkHint = $('f-link-hint');
+var copyLinkBtn = $('adm-copy-link-btn');
+var openPreviewBtn = $('adm-open-preview-btn');
+var copyKakaoBtn = $('adm-copy-kakao-btn');
+var openSmsBtn = $('adm-open-sms-btn');
+var openMailBtn = $('adm-open-mail-btn');
+var channelHintEl = $('adm-channel-hint');
+var recipients = [];
+var selectedId = null;
+function createSampleRecipient() {
+return {
+id: makeId(),
+name: '홍길동',
+phone: '',
+email: '',
+tone: '격식',
+message: TONE_TEMPLATES['격식'],
+signature: DEFAULT_SIGNATURE,
+sent: false,
+sentAt: ''
+};
+}
+function loadRecipients() {
+try {
+var raw = window.localStorage.getItem(STORAGE_KEY);
+if (raw) {
+var parsed = JSON.parse(raw);
+if (Array.isArray(parsed) && parsed.length > 0) {
+return parsed;
+}
+}
+} catch (e) {}
+return [createSampleRecipient()];
+}
+function saveRecipients() {
+try {
+window.localStorage.setItem(STORAGE_KEY, JSON.stringify(recipients));
+autosaveEl.textContent = '브라우저에 저장됨';
+} catch (e) {
+autosaveEl.textContent = '저장 공간 오류';
+}
+}
+function getSelected() {
+var i;
+for (i = 0; i < recipients.length; i++) {
+if (recipients[i].id === selectedId) {
+return recipients[i];
+}
+}
+return null;
+}
+function buildPersonalLink(rec) {
+if (!rec) { return ''; }
+var code = encodeCardData({
+n: rec.name,
+m: rec.message,
+s: rec.signature || DEFAULT_SIGNATURE
+});
+return getBaseUrl() + '#d=' + code;
+}
+function buildShareMessage(rec, link) {
+var salutation = rec.name ? (rec.name.slice(-1) === '님' ? rec.name : rec.name + ' 님') : '소중한 분';
+var sig = (rec.signature || DEFAULT_SIGNATURE).trim() || DEFAULT_SIGNATURE;
+return salutation + ', 2027년 새해 복 많이 받으세요.\n' +
+'감사의 마음을 담아 신년인사 카드를 보내드립니다.\n' +
+'아래 링크를 눌러 확인해 보세요.\n\n' +
+link + '\n\n' +
+sig;
+}
+function renderCounter() {
+var sentCount = 0;
+var i;
+for (i = 0; i < recipients.length; i++) {
+if (recipients[i].sent) { sentCount += 1; }
+}
+counterEl.textContent = '(' + sentCount + '/' + recipients.length + ' 발송 완료)';
+}
+function renderList() {
+renderCounter();
+listEl.innerHTML = '';
+if (recipients.length === 0) {
+var emptyLi = document.createElement('li');
+emptyLi.className = 'empty-editor';
+emptyLi.textContent = '등록된 대상자가 없습니다.';
+listEl.appendChild(emptyLi);
+return;
+}
+var i, rec, li, selBtn, badge, meta, nameSpan, subSpan, delBtn, subParts;
+for (i = 0; i < recipients.length; i++) {
+rec = recipients[i];
+li = document.createElement('li');
+li.className = 'recipient-item' + (rec.id === selectedId ? ' is-selected' : '');
+selBtn = document.createElement('button');
+selBtn.type = 'button';
+selBtn.className = 'recipient-select-btn';
+selBtn.setAttribute('data-id', rec.id);
+badge = document.createElement('span');
+badge.className = 'sent-badge' + (rec.sent ? ' is-sent' : '');
+badge.textContent = rec.sent ? '[v]' : '[ ]';
+badge.setAttribute('aria-label', rec.sent ? '발송 완료' : '미발송');
+meta = document.createElement('span');
+meta.className = 'recipient-meta';
+nameSpan = document.createElement('span');
+nameSpan.className = 'recipient-item-name';
+nameSpan.textContent = rec.name || '(이름 미입력)';
+subParts = [rec.tone || '격식'];
+if (rec.phone) { subParts.push(rec.phone); }
+else if (rec.email) { subParts.push(rec.email); }
+subSpan = document.createElement('span');
+subSpan.className = 'recipient-item-sub';
+subSpan.textContent = subParts.join(' · ');
+meta.appendChild(nameSpan);
+meta.appendChild(subSpan);
+selBtn.appendChild(badge);
+selBtn.appendChild(meta);
+delBtn = document.createElement('button');
+delBtn.type = 'button';
+delBtn.className = 'recipient-del-btn';
+delBtn.setAttribute('data-del-id', rec.id);
+delBtn.setAttribute('aria-label', (rec.name || '대상자') + ' 삭제');
+delBtn.textContent = '삭제';
+li.appendChild(selBtn);
+li.appendChild(delBtn);
+listEl.appendChild(li);
+}
+}
+function updateToneButtons(tone) {
+var buttons = fToneGroup.querySelectorAll('.tone-btn');
+var i;
+for (i = 0; i < buttons.length; i++) {
+if (buttons[i].getAttribute('data-tone') === tone) {
+buttons[i].classList.add('is-active');
+} else {
+buttons[i].classList.remove('is-active');
+}
+}
+}
+function updateLinkAndHelpers(rec) {
+if (!rec) { return; }
+var hasRequired = Boolean((rec.name || '').trim() && (rec.message || '').trim());
+var link = buildPersonalLink(rec);
+fCardLink.value = link;
+if (!hasRequired) {
+fLinkHint.textContent = '받는 분 이름과 맞춤 인사말을 모두 입력하면 전용 카드가 완성됩니다.';
+} else {
+fLinkHint.textContent = '링크에 인사말 데이터가 안전하게 인코딩되어 별도 서버 없이 바로 열립니다.';
+}
+copyLinkBtn.disabled = !hasRequired;
+openPreviewBtn.disabled = !hasRequired;
+copyKakaoBtn.disabled = !hasRequired;
+var cleanPhone = (rec.phone || '').replace(/[^0-9+]/g, '');
+var cleanEmail = (rec.email || '').trim();
+var smsReady = hasRequired && cleanPhone.length >= 4;
+var mailReady = hasRequired && cleanEmail.indexOf('@') > 0;
+openSmsBtn.disabled = !smsReady;
+openMailBtn.disabled = !mailReady;
+var hints = [];
+if (!cleanPhone) { hints.push('연락처를 입력하면 문자 앱 열기가 활성화됩니다.'); }
+if (!cleanEmail) { hints.push('이메일을 입력하면 메일 열기가 활성화됩니다.'); }
+channelHintEl.textContent = hints.join(' ');
+}
+function renderEditor() {
+var rec = getSelected();
+if (!rec) {
+emptyEditorEl.classList.remove('hidden');
+editorBodyEl.classList.add('hidden');
+return;
+}
+emptyEditorEl.classList.add('hidden');
+editorBodyEl.classList.remove('hidden');
+fName.value = rec.name || '';
+fSignature.value = rec.signature || DEFAULT_SIGNATURE;
+fPhone.value = rec.phone || '';
+fEmail.value = rec.email || '';
+fMessage.value = rec.message || '';
+fSent.checked = Boolean(rec.sent);
+fSentAt.textContent = rec.sent && rec.sentAt ? ('발송일시: ' + rec.sentAt) : '미발송';
+updateToneButtons(rec.tone || '격식');
+updateLinkAndHelpers(rec);
+}
+function syncFieldChange() {
+var rec = getSelected();
+if (!rec) { return; }
+rec.name = fName.value;
+rec.signature = fSignature.value || DEFAULT_SIGNATURE;
+rec.phone = fPhone.value;
+rec.email = fEmail.value;
+rec.message = fMessage.value;
+saveRecipients();
+renderList();
+updateLinkAndHelpers(rec);
+}
+listEl.addEventListener('click', function (e) {
+var target = e.target;
+while (target && target !== listEl) {
+if (target.hasAttribute('data-del-id')) {
+var delId = target.getAttribute('data-del-id');
+var targetRec = null;
+var idx = -1;
+var i;
+for (i = 0; i < recipients.length; i++) {
+if (recipients[i].id === delId) {
+targetRec = recipients[i];
+idx = i;
+break;
+}
+}
+if (idx !== -1) {
+var label = (targetRec.name || '선택한 대상자').trim();
+if (window.confirm('"' + label + '" 항목을 목록에서 삭제할까요?')) {
+recipients.splice(idx, 1);
+if (selectedId === delId) {
+selectedId = recipients.length > 0 ? recipients[Math.min(idx, recipients.length - 1)].id : null;
+}
+saveRecipients();
+renderList();
+renderEditor();
+showToast('대상자가 삭제되었습니다.');
+}
+}
+return;
+}
+if (target.hasAttribute('data-id')) {
+selectedId = target.getAttribute('data-id');
+renderList();
+renderEditor();
+return;
+}
+target = target.parentNode;
+}
+});
+addBtn.addEventListener('click', function () {
+var newRec = {
+id: makeId(),
+name: '',
+phone: '',
+email: '',
+tone: '격식',
+message: TONE_TEMPLATES['격식'],
+signature: DEFAULT_SIGNATURE,
+sent: false,
+sentAt: ''
+};
+recipients.unshift(newRec);
+selectedId = newRec.id;
+saveRecipients();
+renderList();
+renderEditor();
+fName.focus();
+});
+fName.addEventListener('input', syncFieldChange);
+fSignature.addEventListener('input', syncFieldChange);
+fPhone.addEventListener('input', syncFieldChange);
+fEmail.addEventListener('input', syncFieldChange);
+fMessage.addEventListener('input', syncFieldChange);
+fToneGroup.addEventListener('click', function (e) {
+var btn = e.target;
+if (!btn || !btn.classList || !btn.classList.contains('tone-btn')) { return; }
+var rec = getSelected();
+if (!rec) { return; }
+var tone = btn.getAttribute('data-tone');
+rec.tone = tone;
+if (TONE_TEMPLATES[tone]) {
+rec.message = TONE_TEMPLATES[tone];
+fMessage.value = rec.message;
+}
+saveRecipients();
+updateToneButtons(tone);
+renderList();
+updateLinkAndHelpers(rec);
+showToast('"' + tone + '" 톤 인사말 템플릿을 적용했습니다.');
+});
+fSent.addEventListener('change', function () {
+var rec = getSelected();
+if (!rec) { return; }
+rec.sent = Boolean(fSent.checked);
+rec.sentAt = rec.sent ? formatNowTimestamp() : '';
+fSentAt.textContent = rec.sent ? ('발송일시: ' + rec.sentAt) : '미발송';
+saveRecipients();
+renderList();
+});
+copyLinkBtn.addEventListener('click', function () {
+var rec = getSelected();
+if (!rec) { return; }
+var link = buildPersonalLink(rec);
+copyToClipboard(link, function () {
+showToast('전용 카드 링크가 복사되었습니다.');
+}, function () {
+showToast('복사에 실패했습니다. 링크 입력창을 길게 눌러 복사해 주세요.');
+});
+});
+openPreviewBtn.addEventListener('click', function () {
+var rec = getSelected();
+if (!rec) { return; }
+var link = buildPersonalLink(rec);
+window.open(link, '_blank', 'noopener');
+});
+copyKakaoBtn.addEventListener('click', function () {
+var rec = getSelected();
+if (!rec) { return; }
+var link = buildPersonalLink(rec);
+var text = buildShareMessage(rec, link);
+copyToClipboard(text, function () {
+showToast('복사되었습니다. 카톡 채팅방에 붙여넣으세요');
+}, function () {
+showToast('클립보드 복사에 실패했습니다.');
+});
+});
+openSmsBtn.addEventListener('click', function () {
+var rec = getSelected();
+if (!rec) { return; }
+var phoneDigits = (rec.phone || '').replace(/[^0-9+]/g, '');
+if (!phoneDigits) {
+showToast('연락처를 먼저 입력해 주세요.');
+return;
+}
+var link = buildPersonalLink(rec);
+var body = encodeURIComponent(buildShareMessage(rec, link));
+var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent || '');
+var sep = isIOS ? '&' : '?';
+window.location.href = 'sms:' + phoneDigits + sep + 'body=' + body;
+});
+openMailBtn.addEventListener('click', function () {
+var rec = getSelected();
+if (!rec) { return; }
+var email = (rec.email || '').trim();
+if (!email) {
+showToast('이메일을 먼저 입력해 주세요.');
+return;
+}
+var link = buildPersonalLink(rec);
+var sig = (rec.signature || DEFAULT_SIGNATURE).trim() || DEFAULT_SIGNATURE;
+var subject = encodeURIComponent('2027년 새해 인사드립니다 (' + sig + ')');
+var body = encodeURIComponent(buildShareMessage(rec, link));
+window.location.href = 'mailto:' + encodeURIComponent(email) + '?subject=' + subject + '&body=' + body;
+});
+csvExportBtn.addEventListener('click', function () {
+var csv = exportRecipientsToCsv(recipients);
+var blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+var url = URL.createObjectURL(blob);
+var a = document.createElement('a');
+var d = new Date();
+var stamp = d.getFullYear() +
+String(d.getMonth() + 1).replace(/^(\d)$/, '0$1') +
+String(d.getDate()).replace(/^(\d)$/, '0$1');
+a.href = url;
+a.download = '2027_신년카드_대상자_' + stamp + '.csv';
+document.body.appendChild(a);
+a.click();
+document.body.removeChild(a);
+setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+showToast('CSV 백업 파일을 내려받았습니다.');
+});
+csvImportBtn.addEventListener('click', function () {
+csvFileInput.value = '';
+csvFileInput.click();
+});
+csvFileInput.addEventListener('change', function () {
+var file = csvFileInput.files && csvFileInput.files[0];
+if (!file) { return; }
+var reader = new FileReader();
+reader.onload = function () {
+try {
+var rows = parseCsvText(String(reader.result || ''));
+if (rows.length === 0) {
+showToast('불러올 데이터가 없는 CSV 파일입니다.');
+return;
+}
+var startIdx = 0;
+if (rows[0] && String(rows[0][0] || '').trim() === '이름') {
+startIdx = 1;
+}
+var imported = [];
+var i, r, tone, sentRaw, isSent;
+for (i = startIdx; i < rows.length; i++) {
+r = rows[i];
+if (!r || r.length === 0) { continue; }
+tone = String(r[3] || '격식').trim();
+if (!TONE_TEMPLATES[tone]) { tone = '격식'; }
+sentRaw = String(r[6] || '').trim().toUpperCase();
+isSent = (sentRaw === 'Y' || sentRaw === 'TRUE' || sentRaw === '1' || sentRaw === '완료' || sentRaw === 'V');
+imported.push({
+id: makeId() + '_' + i,
+name: String(r[0] || '').trim(),
+phone: String(r[1] || '').trim(),
+email: String(r[2] || '').trim(),
+tone: tone,
+message: String(r[4] || TONE_TEMPLATES[tone]),
+signature: String(r[5] || DEFAULT_SIGNATURE).trim() || DEFAULT_SIGNATURE,
+sent: isSent,
+sentAt: String(r[7] || '').trim()
+});
+}
+if (imported.length === 0) {
+showToast('CSV에서 유효한 대상자 행을 찾지 못했습니다.');
+return;
+}
+var replace = true;
+if (recipients.length > 0) {
+replace = window.confirm(
+imported.length + '건을 불러옵니다.\n\n[확인] 기존 목록을 새 CSV로 교체\n[취소] 기존 목록 아래에 추가'
+);
+}
+if (replace) {
+recipients = imported;
+} else {
+recipients = recipients.concat(imported);
+}
+selectedId = recipients[0] ? recipients[0].id : null;
+saveRecipients();
+renderList();
+renderEditor();
+showToast(imported.length + '건의 대상자를 불러왔습니다.');
+} catch (err) {
+showToast('CSV 파일을 읽는 중 오류가 발생했습니다.');
+}
+};
+reader.readAsText(file, 'UTF-8');
+});
+recipients = loadRecipients();
+selectedId = recipients.length > 0 ? recipients[0].id : null;
+saveRecipients();
+renderList();
+renderEditor();
+}
+/* =========================================================
+ENTRY POINT
+========================================================= */
+if (isAdminMode()) {
+initAdminMode();
+} else {
+initRecipientMode();
+}
+})();
+</script>
+</body>
+</html>
