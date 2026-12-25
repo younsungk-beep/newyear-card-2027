@@ -164,8 +164,8 @@ return encodeBase64Url(JSON.stringify(payload));
 }
 function decodeCardDataFromHash(hashStr) {
 if (!hashStr) { return null; }
-var cleaned = hashStr.charAt(0) === '#' ? hashStr.slice(1) : hashStr;
-var match = /(?:^|&)d=([^&]+)/.exec(cleaned);
+var cleaned = hashStr.charAt(0) === '#' || hashStr.charAt(0) === '?' ? hashStr.slice(1) : hashStr;
+var match = /(?:^|[?&])d=([^&]+)/.exec(cleaned);
 if (!match || !match[1]) { return null; }
 try {
 var jsonStr = decodeBase64Url(match[1]);
@@ -183,6 +183,20 @@ s: s || DEFAULT_SIGNATURE
 } catch (e) {
 return null;
 }
+}
+function decodeCardDataFromLocation() {
+var fromHash = decodeCardDataFromHash(window.location.hash);
+if (fromHash) { return fromHash; }
+var search = window.location.search || '';
+if (!search) { return null; }
+var query = search.charAt(0) === '?' ? search.slice(1) : search;
+var match = /(?:^|&)d=([^&]+)/.exec(query);
+if (!match || !match[1]) { return null; }
+var value = match[1];
+try {
+value = decodeURIComponent(value);
+} catch (e) {}
+return decodeCardDataFromHash('d=' + value);
 }
 function formatSalutation(name) {
 var trimmed = String(name || '').trim();
@@ -490,14 +504,72 @@ document.addEventListener('visibilitychange', function () {
 if (document.hidden) { stopLoop(); } else { startLoop(); }
 });
 }
+function normalizeCardEntry(entry) {
+if (!entry || typeof entry !== 'object') { return null; }
+var n = typeof entry.n === 'string' ? entry.n.trim() : '';
+var m = typeof entry.m === 'string' ? entry.m.trim() : '';
+var s = typeof entry.s === 'string' ? entry.s.trim() : '';
+if (!n && !m) { return null; }
+return {
+n: n || SAMPLE_CARD.n,
+m: m || SAMPLE_CARD.m,
+s: s || DEFAULT_SIGNATURE
+};
+}
+function lookupCardInCardsJson(json, cardId) {
+if (!json || typeof json !== 'object') { return null; }
+var target = String(cardId || '').trim().toLowerCase();
+if (!target) { return null; }
+var i, key, found;
+var keys = Object.keys(json);
+for (i = 0; i < keys.length; i++) {
+key = keys[i];
+if (String(key).trim().toLowerCase() !== target) { continue; }
+found = normalizeCardEntry(json[key]);
+if (found) { return found; }
+}
+return null;
+}
+function readLocalCardForShortId(cardId) {
+var target = String(cardId || '').trim().toLowerCase();
+if (!target) { return null; }
+try {
+var raw = window.localStorage.getItem(STORAGE_KEY);
+if (!raw) { return null; }
+var list = JSON.parse(raw);
+if (!Array.isArray(list)) { return null; }
+var i, rec, sid, normalized;
+for (i = 0; i < list.length; i++) {
+rec = list[i];
+if (!rec || typeof rec !== 'object') { continue; }
+sid = typeof rec.shortId === 'string' ? rec.shortId.trim().toLowerCase() : '';
+if (!sid || sid !== target) { continue; }
+normalized = normalizeCardEntry({ n: rec.name, m: rec.message, s: rec.signature });
+if (normalized) { return normalized; }
+}
+} catch (e) {}
+return null;
+}
 function applyCardFromHash() {
-var decoded = decodeCardDataFromHash(window.location.hash);
+var decoded = decodeCardDataFromLocation();
 applyCardData(decoded || SAMPLE_CARD);
 }
 function loadInitialCard() {
-applyCardFromHash();
 var cardId = getQueryParam('id');
-if (!cardId || typeof fetch !== 'function') { return; }
+var fromUrl = decodeCardDataFromLocation();
+if (!cardId) {
+applyCardData(fromUrl || SAMPLE_CARD);
+return;
+}
+var localCard = readLocalCardForShortId(cardId);
+if (fromUrl) {
+applyCardData(fromUrl);
+} else if (localCard) {
+applyCardData(localCard);
+} else {
+applyCardData(SAMPLE_CARD);
+}
+if (typeof fetch !== 'function') { return; }
 try {
 fetch('./cards.json?v=' + Date.now(), { cache: 'no-store' })
 .then(function (res) {
@@ -505,26 +577,18 @@ if (!res || !res.ok) { throw new Error('HTTP ' + (res ? res.status : 0)); }
 return res.json();
 })
 .then(function (json) {
-if (!json || typeof json !== 'object' || !Object.prototype.hasOwnProperty.call(json, cardId)) {
+var entry = lookupCardInCardsJson(json, cardId);
+if (entry) {
+applyCardData(entry);
 return;
 }
-var entry = json[cardId];
-if (!entry || typeof entry !== 'object') { return; }
-var n = typeof entry.n === 'string' ? entry.n.trim() : '';
-var m = typeof entry.m === 'string' ? entry.m.trim() : '';
-var s = typeof entry.s === 'string' ? entry.s.trim() : '';
-if (!n && !m) { return; }
-applyCardData({
-n: n || SAMPLE_CARD.n,
-m: m || SAMPLE_CARD.m,
-s: s || DEFAULT_SIGNATURE
-});
+if (!fromUrl && localCard) { applyCardData(localCard); }
 })
 .catch(function () {
-applyCardFromHash();
+if (!fromUrl && localCard) { applyCardData(localCard); }
 });
 } catch (e) {
-applyCardFromHash();
+if (!fromUrl && localCard) { applyCardData(localCard); }
 }
 }
 function spawnGoldParticles() {
@@ -980,7 +1044,7 @@ fShortIdInfo.appendChild(document.createTextNode('짧은 링크 예시: ' + shor
 if (!hasRequired) {
 fLinkHint.textContent = '받는 분 이름과 맞춤 인사말을 모두 입력하면 전용 카드가 완성됩니다.';
 } else if (shortLinkMode) {
-fLinkHint.textContent = '짧은 링크(?id=...) 모드 활성화 중 — 아래 cards.json을 저장소에 올린 뒤 전송해 주세요.';
+fLinkHint.textContent = '짧은 링크(?id=...) 모드 활성화 중 — 이 브라우저에서는 저장된 이름이 바로 보이고, 다른 기기로 보내려면 아래 cards.json을 저장소에 올려 주세요.';
 } else {
 fLinkHint.textContent = '인사말은 링크 안에 담겨 전달됩니다. 민감한 개인정보는 입력하지 마세요.';
 }
